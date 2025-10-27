@@ -1,0 +1,99 @@
+body {
+  font-family: "Noto Sans Devanagari", Arial, sans-serif;
+  margin: 0;
+  background-color: #fafafa;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #d62828;
+  color: white;
+  padding: 10px 20px;
+}
+
+header h1 {
+  font-size: 2rem;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.logo {
+  width: 10px;
+  height: 10px;
+}
+
+.content {
+  display: flex;
+  justify-content: space-around;
+  margin: 30px;
+  flex-wrap: wrap;
+}
+
+.column {
+  width: 45%;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.column img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+.btn-container {
+  text-align: center;
+  margin: 30px;
+}
+
+.next-btn {
+  background-color: #1d3557;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.next-btn:hover {
+  background-color: #457b9d;
+}
+
+footer {
+  background-color: #003049;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+{
+  
+}
+
+.owner {
+  display: inline-block;
+  margin: 10px 20px;
+}
+
+.owner img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-bottom: 5px;
+}
+
+.address {
+  margin-top: 10px;
+  font-size: 1rem;
+}
